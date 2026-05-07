@@ -8,16 +8,13 @@
     </div>
     <style>
         .portfolio_item_container{
-            /* width: 80vw; */
+            width: 40rem;
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
-            margin: 10vh auto;
+            margin: auto;
             transition: all 0.5s ease-in-out;
-            &:hover{
-                transform: scale(1.5);
-            }
         }
         .portfolio_item_body{
             display: flex;
@@ -33,7 +30,7 @@
         }
         @media screen and (max-width:1000) {
             .portfolio_item_container{
-                width: 100%;
+                width: 100vw;
             }
             .portfolio_item_image{
                 width: 100% !important;

@@ -9,7 +9,7 @@
     <style>
         .hero_container{
             width: 100%;
-            height: 100%;
+            height: 80vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -51,8 +51,8 @@
                 console.log(hero.style.getPropertyValue('--font_size_title'))
                 hero.style.backgroundImage = `url(${data.bg_image_url})`
                 hero.style.backgroundSize = "cover"
-                hero.style.backgroundBlendMode = "lighten"
-                hero.style.backgroundColor = "rgba(255, 255, 255, 0.7)"
+                hero.style.backgroundBlendMode = "overlay"
+                hero.style.backgroundColor = "rgba(0, 0, 0, 0.9)"
                 hero.style.backgroundPosition = "center"
                 hero.style.width = "100%"
                 hero.style.height = "100%" 
